@@ -15,14 +15,14 @@
 <h2> TABLE OF CONTENTS </h2>
 
 <ol>
- <li> 1. Introduction & Methodology </li>
- <li> 2. Executable Python Script [The entire report in Python code.] </li>
- <li> 3. Jupyter Notebook File [The entire report in Python code with the outputs including visualizations, analysis, discussion, and conclusion.] </li>
- <li> 4. Block 9 [Wrangled data frame consisting of the representatives and their respective metrics.] </li>
- <li> 5. Block 10 ['Average Percent to Goal for AT&T Sales Consultants - June 2025 to August 2025'| Bar graph & analysis] </li>
- <li> 6. Block 11 ['Slice of the Phone Sales Pie' | Pie graphs & analysis] </li>
- <li> 7. Block 12 ['Slice of the Internet Sales Pie | Pie graphs & analysis] </li>
- <li> 8. Block 13 ['Statistical Values for 3 Month Average Performance | Box plots & analysis] </li>
- <li> 9. Block 14 [Discussion] </li>
- <li> 10. Block 15 [Conclusion] </li>
+ <li> Introduction & Methodology </li>
+ <li> Executable Python Script [The entire report in Python code.] </li>
+ <li> Jupyter Notebook File [The entire report in Python code with the outputs including visualizations, analysis, discussion, and conclusion.] </li>
+ <li> Block 9 [Wrangled data frame consisting of the representatives and their respective metrics.] </li>
+ <li> Block 10 ['Average Percent to Goal for AT&T Sales Consultants - June 2025 to August 2025'| Bar graph & analysis] </li>
+ <li> Block 11 ['Slice of the Phone Sales Pie' | Pie graphs & analysis] </li>
+ <li> Block 12 ['Slice of the Internet Sales Pie | Pie graphs & analysis] </li>
+ <li> Block 13 ['Statistical Values for 3 Month Average Performance | Box plots & analysis] </li>
+ <li> Block 14 [Discussion] </li>
+ <li> Block 15 [Conclusion] </li>
 </ol>
