@@ -23,7 +23,7 @@
       
    -	Add a column for average phone sales for the 3 months and average overall sales for the 3 months. Place the average columns at the end of the data frame for a clear depiction of the data.</li>
 
-  <li> Create a bar graph depicting the 3-month average sales performance of consultants in the key metrics and overall. By visualizing each individual’s performance over the period, I’m able to pinpoint who is meeting their goals consistently and who is not. </li>	
+  <li> Create a bar graph depicting the 3-month average sales performance of consultants in key metrics and overall. By visualizing each individual’s performance over the period, I’m able to pinpoint who is meeting their goals consistently and who is not. </li>	
   <li> Create pie graphs showcasing the total phone sales attainment for each month and the portion each consultant’s sales accounted for. This visualization gives me a look at how each individual performed compared to everyone else and the whole team regardless of what their actual percentage was. </li>	
   <li> Create pie graphs showcasing the total internet sales attainment for each month and the portion each consultant’s sales accounted for. This was done for the same reason as the phone sales pie graphs. </li>	
   <li> Create box plots showcasing the statistical values for the 3-month average columns. These visualizations allowed me to look at the store’s performance from a high level. The median for overall sales attainment is a strong indicator of how the team is performing as a whole. </li>	
